@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!-- 
+    الاسم: عبدالله منيع الله المطيري
+    الرقم الجامعي: 44457420
+-->
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الشخصي الاول</title>
+    
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Tahoma, sans-serif;
+        }
+        
+        h1 {
+            color: red;
+            text-align: center;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        p {
+            color: darkblue;
+        }
+
+        .profile-image {
+            float: left;
+            margin-right: 20px; 
+            margin-left: 15px;
+        }
+
+        ul {
+            list-style-type: lower-roman;
+        }
+
+        table thead tr {
+            background-color: #e9e9e9; 
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        form {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; 
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50; 
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>موقعي الشخصي الاول</h1>
+
+        <img src="./HTML&CSS/Photo.jpg" alt="صورة عبدالله منيع الله المطيري" width="150" height="150" class="profile-image">
+
+        <p>
+            أنا طالب جامعي طموح، أدرس تخصص نظم المعلومات الإدارية (MIS )، وأسعى من خلال دراستي لربط عالم التكنولوجيا بأساسيات الإدارة. إلى جانب شغفي الأكاديمي، أجد متعة كبيرة في السفر واستكشاف الأماكن الجديدة التي تُثري نظرتي للحياة. لكن طموحي الأكبر يتركز في هدف واضح ومحدد، وهو أن أصبح ضابطًا في الكلية الأمنية، محققًا بذلك رغبتي في خدمة وطني والانضمام إلى سلك الشرف.
+        </p>
+        
+        <div style="clear: both;"></div> 
+
+        <h2>هواياتي</h2>
+        <ul>
+            <li>احب الرمايه بالسلاح (بندقية AK-47)</li>
+            <li>احب القياده بسرعه عاليه في حلبه السباق</li>
+            <li>السفر واستكشاف الأماكن الجديدة</li>
+        </ul>
+
+        <h2>معلوماتي التعليمية</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>المرحلة</th>
+                    <th>المؤسسة التعليمية</th>
+                    <th>السنة والتفاصيل</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>ادرس بكالوريوس تخصص MIS</td>
+                    <td>جامعة الطائف</td>
+                    <td>4 سنه بالجامعه وخريج نهايه السنه (معدل تراكمي 3.29)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>رابط مفيد</h2>
+        <p>
+            لتعلم المزيد عن HTML، يمكنك زيارة <a href="https://www.w3schools.com/html" target="_blank">موقع W3Schools</a>.
+        </p>
+
+
+        <h2>تواصل معي</h2>
+        <form action="#" method="post">
+
+            <label for="name">الاسم:</label>  
+
+            <input type="text" id="name" name="name">  
+            <label for="email">البريد الإلكتروني:</label>  
+
+            <input type="email" id="email" name="email">  
+            <label for="message">الرسالة:</label>  
+            <textarea id="message" name="message" rows="4"></textarea>  
+            <input type="submit" value="إرسال">
+        </form>
+
+    </div> 
+
+</body>
+</html>
